@@ -18,7 +18,3 @@ The program compares the input values with predefined gesture patterns and outpu
 - THANK YOU: 100 100 100 100 100 (Fist)
 - YES: 0 0 100 100 100 (Two fingers up)
 - NO: 0 100 100 100 100 (Thumb up)
-
-## How to Run
-```bash
-python main.py
